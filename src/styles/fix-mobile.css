@@ -1,0 +1,20 @@
+/* Arreglo responsive: evita que algo se salga del ancho y encoja toda la página en el celular */
+html, body { max-width: 100%; overflow-x: hidden; }
+
+@media (max-width: 860px) {
+  /* El brillo detrás de Jaky era más ancho que la pantalla */
+  .hero-jaky .glow { width: 280px; height: 280px; }
+  .hero-robot { width: min(260px, 70vw); }
+  .code-win.w1 { left: 0; }
+  .code-win.w2 { right: 0; }
+  .asst-jaky .jaky, .contact-jaky .jaky { width: min(260px, 70vw); height: auto; }
+
+  /* Antes de aparecer, los bloques estaban corridos 70px a los lados y eso ensanchaba la página */
+  .reveal.left:not(.in), .reveal.right:not(.in) { transform: translateY(40px); }
+
+  /* Que nada se pase del ancho de la pantalla */
+  .brand { font-size: clamp(56px, 18vw, 90px); }
+  .pill { font-size: 20px; padding: 8px 22px; }
+  .section { padding: 90px 6vw 30px; }
+  img, svg, video { max-width: 100%; }
+}

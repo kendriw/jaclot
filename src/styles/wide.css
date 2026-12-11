@@ -1,0 +1,75 @@
+/* Diseño más ancho y más grande (solo pantallas de computador) */
+@media (min-width: 861px) {
+  .nav { padding: 18px 4vw; }
+  .logo { font-size: 30px; }
+  .menu { gap: 36px; font-size: 19px; }
+  .btn.small { font-size: 18px; padding: 11px 26px; }
+  .drop-m { min-width: 320px; font-size: 18px; }
+
+  .hero { max-width: 1720px; padding: 130px 4vw 90px; gap: 70px; grid-template-columns: 1.05fr 1fr; }
+  .hero-robot { width: min(580px, 100%); height: auto; }
+  .hero-jaky .glow { width: 680px; height: 680px; }
+  .hero-jaky .bubble { width: 310px; font-size: 21px; padding: 20px 24px; right: -2%; }
+  .code-win { width: 150px; height: 116px; }
+  .code-win b { font-size: 34px; }
+  .script { font-size: clamp(32px, 3.4vw, 54px); }
+  .brand { font-size: clamp(90px, 13vw, 220px); }
+  .pill { font-size: 32px; padding: 10px 40px; }
+  .lead { max-width: 680px; font-size: clamp(21px, 1.6vw, 28px); }
+  .btn.big { font-size: 25px; padding: 19px 46px; }
+  .chips li { font-size: 19px; padding: 11px 22px; }
+  .marquee .track span, .track span { font-size: 30px; }
+
+  .section { max-width: 1640px; padding: 140px 4vw 60px; }
+  .section h2 { font-size: clamp(40px, 5.2vw, 78px); margin-bottom: 52px; }
+  .section-intro, .about-text p, .asst-grid p { font-size: clamp(20px, 1.5vw, 25px); }
+  .section-intro { max-width: 70ch; }
+  .about { gap: 80px; margin-bottom: 60px; }
+  .stat { padding: 34px 20px; }
+  .stat b { font-size: 64px; }
+  .stat span { font-size: 18px; }
+
+  .grid2, .grid3 { gap: 28px; }
+  .svc { padding: 40px; gap: 14px; border-radius: 34px; }
+  .svc h3 { font-size: 31px; }
+  .svc p { font-size: 19px; }
+  .more { font-size: 18px; }
+  .card-icon { width: 76px; height: 76px; }
+  .card-icon i { font-size: 36px; }
+
+  .steps { gap: 28px; }
+  .step-ic { width: 108px; height: 108px; font-size: 44px; }
+  .step-ic b { width: 34px; height: 34px; font-size: 18px; }
+  .steps li:not(:last-child)::after { top: 52px; left: calc(50% + 68px); width: calc(100% - 96px); }
+  .steps h3 { font-size: 27px; }
+  .steps p { font-size: 18px; max-width: 26ch; }
+
+  .asst-grid { padding: 64px; gap: 70px; border-radius: 44px; }
+  .asst-jaky .jaky { width: min(400px, 100%); }
+  .chip { font-size: 17px; padding: 11px 20px; }
+
+  .checks { font-size: clamp(26px, 2.6vw, 40px); gap: 24px; }
+  .check { width: 48px; }
+  .trust { gap: 70px; }
+  .trust-item { font-size: 23px; }
+  .trust-item span { font-size: 60px; }
+
+  .contact-grid { gap: 80px; }
+  .contact-jaky .jaky { width: min(460px, 100%); }
+  .form input, .form textarea { font-size: 20px; padding: 18px 24px; }
+  .send { height: 70px; }
+  .info-card { padding: 20px 28px; }
+  .info-card b { font-size: 21px; }
+  .info-card small { font-size: 16px; }
+  .info-card > i { font-size: 40px; }
+  footer { font-size: 16px; }
+
+  .modal { width: min(700px, 100%); padding: 42px; }
+  .modal-head h3 { font-size: 34px; }
+  .modal-body p, .mlist li { font-size: 19px; }
+  .chat { width: min(440px, calc(100vw - 32px)); height: min(620px, calc(100vh - 130px)); }
+  .msg { font-size: 16.5px; }
+}
+@media (min-width: 1300px) {
+  .grid2 { grid-template-columns: repeat(4, 1fr); }
+}
